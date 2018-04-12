@@ -1,0 +1,8 @@
+PROGRAMŲ SISTEMŲ INŽINERIJA (P175B015) 
+
+Ketvirtadieniais 13:30
+
+
+SEMESTRO PROJEKTAS (PR00B121)
+
+Antradieniais 17:00
